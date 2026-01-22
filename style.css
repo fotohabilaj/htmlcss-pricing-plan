@@ -2,27 +2,50 @@
 
 
 *{
-
-
-
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 
 }
 
 .container{
-
+    
     max-width: 1024px;
+    min-width: 436px;
+    padding: 1rem;
     margin: 0 auto;
-    display: flex;
-    flex-wrap: 1;
     font-family: sans-serif;
-    padding: 3rem;
-
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    
 }
 
 .header{
+    
+    min-width: 360px;
+    padding-top: 1rem;
 
-    max-width: 700px;
-    max-height: 100px;
-    background-color: aqua;
+    p{ 
+        font-size: 14px; 
+        color: rgba(49, 44, 44, 0.829); 
+    
+     }
+       
+    
 
 }
+.buttons{
+    padding-top: 1rem;
+    padding-right: 1rem;
+    text-align: end;
+    align-items: end;
+    margin-left: auto;
+}
+button{
+    font-size: 20px;
+    border-color: rgba(255, 255, 255, 0);
+    background-color: rgba(255, 255, 255, 0);
+    
+}
+
