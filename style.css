@@ -5,16 +5,14 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-
+    font-family: sans-serif;
 }
 
 .container{
     
     max-width: 1024px;
-    min-width: 436px;
     padding: 1rem;
     margin: 0 auto;
-    font-family: sans-serif;
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
@@ -48,4 +46,234 @@ button{
     background-color: rgba(255, 255, 255, 0);
     
 }
+
+.container2{
+    
+    max-width: 1024px;
+    min-width: 436px;
+    padding: 1rem;
+    margin: 0 auto;
+    
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    
+}
+
+.card1{
+    margin: 1rem;
+    padding: 1rem;
+    width: 300px;
+    height: 600px;
+    border-radius: 20px;
+    background-color: rgb(127, 255, 212);
+
+    .vflex{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        j
+    }
+
+    .c-header{
+
+        margin: 2rem;
+        p{
+            color: rgba(95, 95, 95, 0.842);
+        }
+
+    }
+
+    .cost{
+        text-align: center;
+        .price{
+            font-size: 40px;
+            font-weight: bold;
+        }
+        .mo{
+            color: rgba(95, 95, 95, 0.842);
+        }
+    }
+    .under-cost{
+        text-align: center;
+        margin-top: 25px;
+        .sale{
+            font-size: 20px;
+            border-radius: 8px;
+            padding: 5px;
+            background-color: rgba(95, 95, 95, 0.842);
+        }
+    }
+
+    .choose{
+        margin-top: 20px;
+        padding: 15px ;
+        border-radius: 15px;
+        background-color: rgb(71, 12, 233);
+
+    
+        
+    }
+
+    .list{
+        margin-top: 2rem;
+        font-size: 18px;
+        padding-left: 2rem;
+        list-style: none;
+        li{
+            margin-bottom: 15px;
+        }
+        
+    }
+    
+
+
+
+
+}
+
+.card2{
+    margin: 1rem;
+    padding: 1rem;
+    width: 300px;
+    height: 600px;
+    border-radius: 20px;
+    background-color: rgb(127, 255, 212);
+
+    .vflex{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        j
+    }
+
+    .c-header{
+
+        margin: 2rem;
+        p{
+            color: rgba(95, 95, 95, 0.842);
+        }
+
+    }
+
+    .cost{
+        text-align: center;
+        .price{
+            font-size: 40px;
+            font-weight: bold;
+        }
+        .mo{
+            color: rgba(95, 95, 95, 0.842);
+        }
+    }
+    .under-cost{
+        text-align: center;
+        margin-top: 25px;
+        .sale{
+            font-size: 20px;
+            border-radius: 8px;
+            padding: 5px;
+            background-color: rgba(95, 95, 95, 0.842);
+        }
+    }
+
+    .choose{
+        margin-top: 20px;
+        padding: 15px ;
+        border-radius: 15px;
+        background-color: rgb(71, 12, 233);
+
+    
+        
+    }
+
+    .list{
+        margin-top: 2rem;
+        font-size: 18px;
+        padding-left: 2rem;
+        list-style: none;
+        li{
+            margin-bottom: 15px;
+        }
+        
+    }
+    
+
+
+
+
+}
+
+.card3{
+    margin: 1rem;
+    padding: 1rem;
+    width: 300px;
+    height: 600px;
+    border-radius: 20px;
+    background-color: rgb(127, 255, 212);
+
+    .vflex{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        j
+    }
+
+    .c-header{
+
+        margin: 2rem;
+        p{
+            color: rgba(95, 95, 95, 0.842);
+        }
+
+    }
+
+    .cost{
+        text-align: center;
+        .price{
+            font-size: 40px;
+            font-weight: bold;
+        }
+        .mo{
+            color: rgba(95, 95, 95, 0.842);
+        }
+    }
+    .under-cost{
+        text-align: center;
+        margin-top: 25px;
+        .sale{
+            font-size: 20px;
+            border-radius: 8px;
+            padding: 5px;
+            background-color: rgba(95, 95, 95, 0.842);
+        }
+    }
+
+    .choose{
+        margin-top: 20px;
+        padding: 15px ;
+        border-radius: 15px;
+        background-color: rgb(71, 12, 233);
+
+    
+        
+    }
+
+    .list{
+        margin-top: 2rem;
+        font-size: 18px;
+        padding-left: 2rem;
+        list-style: none;
+        li{
+            margin-bottom: 15px;
+        }
+        
+    }
+    
+
+
+
+
+}
+
 
